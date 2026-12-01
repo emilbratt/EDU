@@ -13,6 +13,7 @@ pub enum Year {
     Year2023,
     Year2024,
     Year2025,
+    Year2026,
 }
 
 impl Year {
@@ -29,6 +30,7 @@ impl Year {
             2023 => Self::Year2023,
             2024 => Self::Year2024,
             2025 => Self::Year2025,
+            2026 => Self::Year2026,
             _ => unreachable!(),
         }
     }
@@ -46,6 +48,7 @@ impl Year {
             Self::Year2023 => "2023",
             Self::Year2024 => "2024",
             Self::Year2025 => "2025",
+            Self::Year2026 => "2026",
         }
     }
 }
