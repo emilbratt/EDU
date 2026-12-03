@@ -22,8 +22,8 @@ pub fn main() {
     for i in 0..total {
         // Makes it so that we itreate 0, 5, 4, 3, 2, 1.. this is crucial.
         let i = ( (0 - i + total) % total ) as usize;
-
-        if let Some(n) = map.get(&WAYPOINTS[i]) {
+        let c = &WAYPOINTS[i];
+        if let Some(n) = map.get(c) {
             // FAST
             ans += 5 + ((n-1) * 6);
 
@@ -44,7 +44,7 @@ pub fn main() {
             //         if _pos == WAYPOINTS.len() {
             //             _pos = 0;
             //         }
-            //         if c == WAYPOINTS[_pos] {
+            //         if *c == WAYPOINTS[_pos] {
             //             break
             //         }
             //     }
