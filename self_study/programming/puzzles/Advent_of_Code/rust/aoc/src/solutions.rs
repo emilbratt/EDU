@@ -108,6 +108,8 @@ mod y2026_d01_p2;
 mod y2026_d02_p1;
 mod y2026_d02_p2;
 
+mod y2026_d03_p1;
+
 pub fn get(year: Year, day: Day, part: Part) -> Option<Solution> {
     let solution = match (year, day, part) {
         // YEAR 2015
@@ -246,6 +248,9 @@ pub fn get(year: Year, day: Day, part: Part) -> Option<Solution> {
         // --- Day 2: Fulminating Farmland ---
         (Year::Year2026, Day::Day02, Part::Part1) => y2026_d02_p1::main,
         (Year::Year2026, Day::Day02, Part::Part2) => y2026_d02_p2::main,
+
+        // --- Day 3: Foggy Forest ---
+        (Year::Year2026, Day::Day03, Part::Part1) => y2026_d03_p1::main,
 
         _ => return None,
     };
