@@ -11,9 +11,7 @@ pub fn main() {
     for size in 1..grid[0].len() {
         for tilt in 0..size {
             ans += count_squares(size,  tilt, &grid);
-            println!("size: {size} - tilt: {tilt}");
         }
-        println!();
     }
 
     print!("{ans}");
